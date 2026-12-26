@@ -1,0 +1,7 @@
+tahap,jumlah_baris
+0. Data awal (pool streaming),15000
+1. Setelah hapus null & kosong,15000
+2. Setelah hapus duplikat,14987
+3. Setelah filter karakter/pola rusak,12298
+4. Setelah filter panjang Q&A layak,9899
+5. Setelah filter jawaban utuh (tidak terpotong),5657
