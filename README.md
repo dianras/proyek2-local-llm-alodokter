@@ -13,7 +13,7 @@ Repositori proyek kelompok fine-tuning Local Large Language Model (LLM) untuk me
 
 | Peran di Panduan | Anggota | Tanggung Jawab Utama |
 | :--- | :--- | :--- |
-| **Anggota 1 (Data Engineer) | Diana Nur Aisyah | Kurasi, cleaning, EDA, konversi JSONL ChatML, evaluasi Before vs After, dan penyusunan dokumen laporan tutorial |
+| **Anggota 1 (Data Engineer)** | Diana Nur Aisyah | Kurasi, cleaning, EDA, konversi JSONL ChatML, evaluasi Before vs After, dan penyusunan dokumen laporan tutorial |
 | **Anggota 2 (ML/Fine-Tuning Engineer)** | `[Nama Anggota 2]` | Konfigurasi QLoRA (Unsloth/LLaMA-Factory), proses training, pemantauan kurva loss, dan ekspor adapter/GGUF |
 | **Anggota 3 (Deployment & Integration Specialist)** | `[Nama Anggota 3]` | Integrasi file GGUF ke Ollama lokal (`Modelfile`), pengujian inferensi lokal, dan antarmuka demo |
 
