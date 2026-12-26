@@ -1,0 +1,20 @@
+# Python & Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Model weights & checkpoints (jangan push file besar ke Git)
+*.gguf
+*.bin
+*.safetensors
+*.pt
+outputs/
+lora_model/
+huggingface_cache/
+
+# OS & Temp
+.DS_Store
+Thumbs.db
+data_alodokter_ready.zip

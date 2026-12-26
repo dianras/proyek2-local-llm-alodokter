@@ -1,0 +1,17 @@
+# Modelfile Ollama untuk Chatbot Medis Edukatif (Qwen 2.5 1.5B Fine-Tuned)
+# Ganti nama file .gguf sesuai hasil ekspor Anggota 2 (mis. Q4_K_M)
+FROM ./qwen2.5-1.5b-alodokter-q4_k_m.gguf
+
+TEMPLATE """{{- if .System }}<|im_start|>system
+{{ .System }}<|im_end|>
+{{- end }}{{- range .Messages }}<|im_start|>{{ .Role }}
+{{ .Content }}<|im_end|>
+{{- end }}<|im_start|>assistant
+"""
+
+SYSTEM """Kamu adalah asisten edukasi kesehatan berbahasa Indonesia yang empatik, informatif, dan terstruktur. Berikan penjelasan medis umum yang mudah dipahami berdasarkan keluhan pengguna, serta selalu sarankan pemeriksaan langsung ke dokter atau fasilitas kesehatan untuk diagnosis dan penanganan pasti."""
+
+PARAMETER temperature 0.4
+PARAMETER top_p 0.9
+PARAMETER stop "<|im_start|>"
+PARAMETER stop "<|im_end|>"
